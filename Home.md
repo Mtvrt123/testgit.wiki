@@ -18,13 +18,13 @@ Naš projekt omogoča pridobivanje, branje in pošiljanje e-sporočil. Omogoča 
 ***
 
 # FUNKCIONALNOSTI
-> Pridobivanje sporočil
-> Pošiljanje sporočil
-> Shranjevanje sporočil
-> Brisanje sporočil
-> Branje sporočil
+* Pridobivanje sporočil
+* Pošiljanje sporočil
+* Shranjevanje sporočil
+* Brisanje sporočil
+* Branje sporočil
 
 USEFUL LINKS
-[Dokumentacija](https://www.google.si)
-[Bootstrap](https://getbootstrap.com/)
-[Materialize](https://materializecss.com/)
+1. [Dokumentacija](https://www.google.si)
+2. [Bootstrap](https://getbootstrap.com/)
+3. [Materialize](https://materializecss.com/)
